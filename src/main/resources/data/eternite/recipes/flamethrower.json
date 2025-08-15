@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "nce",
+    "cFe",
+    "LH "
+  ],
+  "key": {
+    "n": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "c": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "minecraft:fire_charge"
+    },
+    "e": {
+      "item": "eternite:eternite_ingot"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "result": {"item": "eternite:flamethrower"}
+}

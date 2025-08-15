@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "eternite:flamethrower"
+    },
+    "title": {
+      "translate": "advancement.eternite.pyromania.title"
+    },
+    "description": {
+      "translate": "advancement.eternite.pyromania.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_flamethrower": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["eternite:flamethrower"]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "item": "minecraft:netherite_leggings"
+  },
+  "addition": {
+    "item": "eternite:eternite_ingot"
+  },
+  "result": {
+    "item": "eternite:eternite_leggings",
+    "count": 1
+  }
+}

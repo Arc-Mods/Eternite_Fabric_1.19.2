@@ -1,0 +1,16 @@
+{
+  "itemGroup.eternite.eternite": "Eternite",
+  "item.eternite.arpe": "ARPE",
+  "item.eternite.eternite_ingot": "Eternite Ingot",
+  "item.eternite.eternite_helmet": "Eternite Helmet",
+  "item.eternite.eternite_chestplate": "Eternite Chestplate",
+  "item.eternite.eternite_leggings": "Eternite Leggings",
+  "item.eternite.eternite_boots": "Eternite Boots",
+  "enchantment.eternite.jet": "Jet",
+  "enchantment.eternite.jet.desc": "Condenses fire into a focused jet at the cost of faster overheating",
+  "advancement.eternite.pyromania.title": "Pyromania",
+  "advancement.eternite.pyromania.desc": "Obtain an Eternite Flamethrower",
+  "item.eternite.vulkarch_generator": "Vulkarch Generator",
+  "item.eternite.flamethrower": "Eternite Flamethrower",
+  "item.eternite.energy_saber": "Condensed Energy Saber"
+}

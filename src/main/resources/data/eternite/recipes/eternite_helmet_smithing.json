@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "item": "minecraft:netherite_helmet"
+  },
+  "addition": {
+    "item": "eternite:eternite_ingot"
+  },
+  "result": {
+    "item": "eternite:eternite_helmet",
+    "count": 1
+  }
+}
+

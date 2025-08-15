@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:netherite_ingot" },
+    { "item": "minecraft:copper_ingot" },
+    { "item": "minecraft:prismarine_shard" }
+  ],
+  "result": {
+    "item": "eternite:eternite_ingot",
+    "count": 1
+  }
+}
